@@ -104,3 +104,9 @@ obj.AddComponent<コンポーネント名>();
 // ランキング用オブジェクト引き継ぎ
 DontDestroyOnLoad(obj);
 ```
+
+### public時の記載
+```C#
+✕ public int hoge;
+○ public int hoge { get; private set; };
+```
