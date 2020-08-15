@@ -107,8 +107,10 @@ DontDestroyOnLoad(obj);
 
 ### public時の記載
 ```C#
-✕ public int hoge;
-○ public int hoge { get; private set; };
+// ✕
+public int hoge;
+// ○
+public int hoge { get; private set; };
 ```
 
 #### テキストボックス入力の参照  
