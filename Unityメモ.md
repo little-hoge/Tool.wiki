@@ -124,9 +124,10 @@ Text InputChatFieldText;
 InputChatField = GameObject.Find("InputChatField").GetComponent<InputField>();
 InputChatFieldText = GameObject.Find("InputChatField").GetComponent<Text>();
 
-// ○
-InputChatField.test = "";
 // ✕ InputChatFieldコンテンツタイプによって変わる場合がある(パスの場合＊＊＊表示)
 InputChatFieldText.test = "";
+// ○
+InputChatField.test = "";
+
 
 ```
