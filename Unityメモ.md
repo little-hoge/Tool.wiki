@@ -110,3 +110,21 @@ DontDestroyOnLoad(obj);
 ✕ public int hoge;
 ○ public int hoge { get; private set; };
 ```
+
+#### テキストボックス入力の参照  
+```C#
+using UnityEngine.UI;
+
+InputField InputChatField;
+Text InputChatFieldText;
+
+// オブジェクト設定
+InputChatField = GameObject.Find("InputChatField").GetComponent<InputField>();
+InputChatFieldText = GameObject.Find("InputChatField").GetComponent<Text>();
+
+// ○
+InputChatField.test = "";
+// ✕ InputChatFieldコンテンツタイプによって変わる場合がある(パスの場合＊＊＊表示)
+InputChatFieldText.test = "";
+
+```
