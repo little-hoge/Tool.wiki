@@ -37,3 +37,12 @@
 
 ③.xlsm形式のファイルに保存後、Excelオプションクイックアクセスツールバーに追加  
 <img src="https://user-images.githubusercontent.com/3638785/86394654-de328780-bcd9-11ea-84bb-947ad2fce5ea.JPG" width=50%>
+
+
+# アドイン
+①C:\Users\ユーザー名\AppData\Roaming\Microsoft\AddInsに[アドインファイル](https://github.com/little-hoge/Tool/blob/master/addin/%E6%B1%8E%E7%94%A8.xlam)を配置する。
+  
+②開発>EXCELアドオン>汎用にチェックをつけてOKを押下する。
+<img src="https://user-images.githubusercontent.com/3638785/91713575-000a9680-ebc5-11ea-806b-b064ac2842c2.PNG" width=50%>
+
+③F1で全シート先頭表示、Ctrl+F1でハイライト表示
