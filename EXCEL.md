@@ -45,4 +45,4 @@
 ②開発>EXCELアドオン>汎用にチェックをつけてOKを押下する。
 <img src="https://user-images.githubusercontent.com/3638785/91713575-000a9680-ebc5-11ea-806b-b064ac2842c2.PNG" width=50%>
 
-③F1で全シート先頭表示、Ctrl+F1でハイライト表示
+③動作テスト：F1で全シート先頭表示
