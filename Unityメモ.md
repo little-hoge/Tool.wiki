@@ -110,7 +110,7 @@ DontDestroyOnLoad(obj);
 // ✕
 public int hoge;
 // ○
-public int hoge { get; private set; };
+public int hoge { get; private set; }
 ```
 
 #### テキストボックス入力の参照  
