@@ -128,6 +128,17 @@ InputChatFieldText = GameObject.Find("InputChatField").GetComponent<Text>();
 InputChatFieldText.test = "";
 // ○
 InputChatField.test = "";
+```
 
+#### 複数オブジェクト取得  
+```C#
+// "タグ名"のオブジェクトをすべて取得(順不同)
+GameObject[] obj = GameObject.FindGameObjectsWithTag("タグ名");
 
+// 子オブジェクト取得
+        var obj = GameObject.Find("オブジェクト名").transform;
+
+       foreach (Transform childTransform in obj) {
+           // 小オブジェクト分ループ
+       }
 ```
