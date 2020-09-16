@@ -136,9 +136,9 @@ InputChatField.test = "";
 GameObject[] obj = GameObject.FindGameObjectsWithTag("タグ名");
 
 // 子オブジェクト取得
-        var obj = GameObject.Find("オブジェクト名").transform;
+var obj = GameObject.Find("オブジェクト名").transform;
 
-       foreach (Transform childTransform in obj) {
-           // 小オブジェクト分ループ
-       }
+foreach (Transform childTransform in obj) {
+    // 小オブジェクト分ループ
+}
 ```
