@@ -37,14 +37,6 @@ using Photon.Realtime;
  Player player = PhotonNetwork.LocalPlayer;
 ```
 
-### ニフクラ(ユーザー名取得)  
-```C#
-using NCMB;
-
-// ユーザー名
-NCMBUser.CurrentUser.UserName;
-```
-
 ### 時限処理
 ```C#
 using UnityEngine;
